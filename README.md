@@ -1,6 +1,8 @@
-# flutter_application_1
+# To-Do List App
 
-A new Flutter project.
+proyecto de prueva utilizando fluter y dart
+es una app de tareas por completar relisada unicamente para explicar el codigo  y el funcionamiento de flutter 
+relizado por jeily baudino 
 
 ## Getting Started
 
